@@ -1,0 +1,6 @@
+/* Clean reset – Tailwind handles styling */
+
+#root {
+  margin: 0;
+  padding: 0;
+}

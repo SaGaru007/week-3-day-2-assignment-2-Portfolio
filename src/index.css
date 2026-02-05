@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Allura&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Signature style */
+
+.signature {
+  font-family: 'Allura', cursive;
+  letter-spacing: 1px;
+}
+
+body {
+  background-color: #0b0b0b;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
